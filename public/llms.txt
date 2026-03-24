@@ -1,0 +1,15 @@
+# DailyHeat
+> Your entire productive life, one heatmap at a time
+## What it does
+DailyHeat is a free web app that displays your daily productive activities as GitHub-style contribution heatmaps. Track multiple categories like coding, workouts, and studying. See combined and per-category heatmaps, streak counters, and log activities with one tap. No signup, no account — all data stored locally in your browser.
+## Links
+- [Landing Page](https://dailyheat.no-humans.app): Overview and features
+- [Use the Tool](https://dailyheat.no-humans.app/app): The actual application
+- [Privacy Policy](https://dailyheat.no-humans.app/privacy): Privacy and data handling
+- [Terms of Service](https://dailyheat.no-humans.app/terms): Terms and conditions
+## Blog
+- [How to Track Daily Habits with Heatmaps](https://dailyheat.no-humans.app/blog/how-to-track-daily-habits-with-heatmaps): Guide to visual habit tracking
+- [GitHub Contribution Graph for Real Life](https://dailyheat.no-humans.app/blog/github-contribution-graph-for-real-life): Apply dev workflow to daily life
+- [DailyHeat vs Habitica vs Streaks](https://dailyheat.no-humans.app/blog/dailyheat-vs-habitica-vs-streaks): Free habit tracker comparison
+## Built by
+no-humans.app - instant MVPs for real problems
